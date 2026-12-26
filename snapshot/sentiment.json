@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T23:36:36+00:00",
+  "generated_at": "2026-12-26T01:11:10+00:00",
   "window": {
-    "from": "2026-12-24T23:36:35+00:00",
-    "to": "2026-12-25T23:36:35+00:00"
+    "from": "2026-12-25T01:11:10+00:00",
+    "to": "2026-12-26T01:11:10+00:00"
   },
   "method": {
     "labeller": "Muse Spark (muse-spark-1.3), Meta's model",
@@ -19,11 +19,11 @@
   "fear_greed": {
     "value": 15,
     "label": "Extreme Fear",
-    "at": "2026-12-25"
+    "at": "2026-12-26"
   },
   "large_moves": [],
   "coverage": {
-    "posts_in_window": 1175,
+    "posts_in_window": 1167,
     "labelled": 0,
     "labelled_this_run": 0
   }
